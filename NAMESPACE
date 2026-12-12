@@ -111,6 +111,8 @@ import(stats)
 importFrom(Rcpp,sourceCpp)
 importFrom(grDevices,terrain.colors)
 importFrom(methods,is)
-importFrom(utils,head)
-importFrom(utils,tail)
+importFrom(utils,
+  head,
+  tail
+)
 useDynLib(epiphy)
