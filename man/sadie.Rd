@@ -63,7 +63,10 @@ one, the corresponding disease intensity observations. It can also be a
 \item{...}{Additional arguments to be passed to other methods.}
 
 \item{index}{The index to be calculated: "Perry", "Li-Madden-Xu" or "all".
-By default, only Perry's index is computed for each sampling unit.}
+By default, only Perry's index is computed for each sampling unit.
+Note that the overall index \code{Ia} and its probability \code{Pa}
+are based on Perry's procedure, so they are \code{NA} unless
+\code{"Perry"} or \code{"all"} is selected.}
 
 \item{nperm}{Number of random permutations to assess probabilities.}
 
